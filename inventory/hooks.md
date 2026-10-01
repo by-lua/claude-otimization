@@ -47,6 +47,7 @@
 
 ## StopFailure
 - `*` -> python-launcher.sh
+- `*` -> on-limit.py
 
 ## UserPromptSubmit
 - `*` -> measure.py
