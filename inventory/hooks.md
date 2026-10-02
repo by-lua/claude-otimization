@@ -24,6 +24,7 @@
 - `Agent|Task` -> python-launcher.sh
 - `Bash` -> pretool_secret_guard.py
 - `Bash` -> pretool_capi_test_guard.py
+- `.*pane_spawn.*|Bash` -> python3
 
 ## SessionEnd
 - `*` -> python-launcher.sh
