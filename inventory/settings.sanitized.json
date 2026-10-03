@@ -1,5 +1,5 @@
 {
-  "model": "sonnet",
+  "model": "opus",
   "effortLevel": "low",
   "permissions": {
     "deny": [
@@ -10,7 +10,7 @@
     "BH_AGENT_WORKSPACE",
     "BH_DOMAIN_SKILLS"
   ],
-  "skillOverrides_count": 149,
+  "skillOverrides_count": 160,
   "hook_events": [
     "CwdChanged",
     "PostCompact",
