@@ -1,16 +1,17 @@
 {
-  "model": "opus",
+  "model": "claude-sonnet-5",
   "effortLevel": "low",
   "permissions": {
     "deny": [
-      "Agent"
+      "Agent",
+      "Task"
     ]
   },
   "env_keys": [
     "BH_AGENT_WORKSPACE",
     "BH_DOMAIN_SKILLS"
   ],
-  "skillOverrides_count": 160,
+  "skillOverrides_count": 163,
   "hook_events": [
     "CwdChanged",
     "PostCompact",
