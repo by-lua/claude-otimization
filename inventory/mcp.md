@@ -3,4 +3,5 @@
 | MCP | Tipo | Comando |
 |---|---|---|
 | magic | stdio | npx |
+| meta-ads | http | (remoto) |
 | meta-devtools | http | (remoto) |
