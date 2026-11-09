@@ -1,6 +1,6 @@
 # Skills (contagem; conteudo nao e publicado)
 
-- instaladas: 240
-- em name-only: 193
-- gerenciadas pelo token-diet: 143
-- ultima rodada do token-diet: 2026-11-01 10:21
+- instaladas: 241
+- em name-only: 190
+- gerenciadas pelo token-diet: 140
+- ultima rodada do token-diet: 2026-11-08 09:55
