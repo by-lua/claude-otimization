@@ -11,7 +11,7 @@
     "BH_AGENT_WORKSPACE",
     "BH_DOMAIN_SKILLS"
   ],
-  "skillOverrides_count": 201,
+  "skillOverrides_count": 212,
   "hook_events": [
     "CwdChanged",
     "PostCompact",
