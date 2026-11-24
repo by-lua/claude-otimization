@@ -4,5 +4,5 @@
 |---|---|---|
 | google-flow | stdio | node |
 | magic | stdio | npx |
-| meta-ads | http | (remoto) |
+| meta-ads | stdio | meta-ads-mcp-run |
 | meta-devtools | http | (remoto) |
