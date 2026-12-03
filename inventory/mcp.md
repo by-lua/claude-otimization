@@ -2,6 +2,7 @@
 
 | MCP | Tipo | Comando |
 |---|---|---|
+| cloudflare-luciola | http | (remoto) |
 | google-flow | stdio | node |
 | magic | stdio | npx |
 | meta-ads-official | http | (remoto) |
