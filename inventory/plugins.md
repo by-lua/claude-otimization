@@ -1,4 +1,4 @@
-# Plugins ativos (9)
+# Plugins ativos (10)
 
 | Plugin | Marketplace (repo) |
 |---|---|
@@ -10,4 +10,5 @@
 | context7 | anthropics/claude-plugins-official |
 | frontend-design | anthropics/claude-plugins-official |
 | get-brolls | engenheirodevideo/get-brolls |
+| hostinger | anthropics/claude-plugins-official |
 | mercadopago | anthropics/claude-plugins-official |
