@@ -1,4 +1,4 @@
-# Plugins ativos (10)
+# Plugins ativos (11)
 
 | Plugin | Marketplace (repo) |
 |---|---|
@@ -8,6 +8,7 @@
 | cloudflare | cloudflare/skills |
 | context-mode | mksglu/context-mode |
 | context7 | anthropics/claude-plugins-official |
+| elevenlabs | elevenlabs/plugin |
 | frontend-design | anthropics/claude-plugins-official |
 | get-brolls | engenheirodevideo/get-brolls |
 | hostinger | anthropics/claude-plugins-official |
